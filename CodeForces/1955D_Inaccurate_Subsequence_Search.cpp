@@ -1,3 +1,6 @@
+// Problem: 1955D - Inaccurate Subsequence Search
+// Link: https://codeforces.com/problemset/problem/1955/D
+
 #include <bits/stdc++.h>
 
 using namespace std;
